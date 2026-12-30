@@ -1,7 +1,6 @@
-#installs all the required dependencies for you 
-# im so nice
-
 #this file is basically my version of an invetory handles things i dont want to keep typing
+# im so nice - to myself LEZDUIT
+# plan is to release this on new years 
 
 from pathlib import Path
 import sys
