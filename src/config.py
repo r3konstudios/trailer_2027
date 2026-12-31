@@ -17,8 +17,12 @@ def install_requirements():
         raise FileNotFoundError(f"[WARNING] Requirements file not found : {handler.PATH_REQUIREMENTS}\n")
 
     cmd = [sys.executable, "-m", "pip", "install", "-r", str(handler.PATH_REQUIREMENTS)]
-    result = subprocess.run(cmd, capture_output=True, text=True)
-    if result.returncode != 0:
+    try :
+        result = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+    except subprocess.TimeoutExpired :
+        raise TimeoutError(f"[ERROR] Requirements installation timed out : {handler.PATH_REQUIREMENTS}\n")
+
+    if result.returncode != 0 :
         raise RuntimeError(
             f"Failed to install requirements (exit code {result.returncode}):\n"
             f"{result.stderr or result.stdout}"
@@ -26,4 +30,3 @@ def install_requirements():
     else :
         print("[STATUS] Dependencies installed\n")
     return result
-
