@@ -60,7 +60,7 @@ with studios being studios because we needed something to add after r3kon
         #just make sure you read the note 
 
         # copy the repo
-        git clone [future me insert link] && cd Trailer
+        git clone https://github.com/r3konstudios/trailer_2027.git && cd Trailer
         
         #make sure your env is activated please 
         
