@@ -63,6 +63,9 @@ with studios being studios because we needed something to add after r3kon
         git clone [future me insert link] && cd Trailer
         
         #make sure your env is activated please 
+        
+        #first run 
+        python3 installer.py
 
         python3 main.py # thats it
 
