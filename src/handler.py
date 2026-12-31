@@ -9,6 +9,7 @@ from manim import (
     FadeIn,
     FadeOut,
     ImageMobject,
+    LEFT,
     Scene,
     Text,
     UP,
