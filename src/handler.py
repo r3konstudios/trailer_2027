@@ -3,11 +3,8 @@
 # plan is to release this on new years 
 
 from pathlib import Path
-import sys
-import subprocess
-
 #project parent folder
-PROJECT_PATH        = Path(__file__).resolve().parent;
+PROJECT_PATH        =Path(__file__).resolve().parent.parent
 
 
 #the path for requiremrnts

@@ -1,0 +1,5 @@
+#things that gitub should ignore
+
+
+#folders
+__pycache__
