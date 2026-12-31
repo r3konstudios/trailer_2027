@@ -24,12 +24,13 @@
 # Information
 
 the channel is called [R3konStudios](https://www.youtube.com/@R3konStudios) . the channel name is the initials of its creators :
+    ```
     RRR -> r3
         +
     KON -> KON
         =
     r3kon
-
+    ```
 with studios being studios because we needed something to add after r3kon
 
 
