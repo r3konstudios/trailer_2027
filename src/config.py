@@ -26,3 +26,4 @@ def install_requirements():
     else :
         print("[STATUS] Dependencies installed\n")
     return result
+
